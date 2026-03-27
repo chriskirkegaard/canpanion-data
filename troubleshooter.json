@@ -1,0 +1,197 @@
+{
+  "dataVersion": 1,
+  "description": "Troubleshooter problem database for CANpanion",
+  "entries": [
+    {
+      "id": "no-seal",
+      "icon": "🫙",
+      "title": "Lid didn't seal",
+      "sub": "Pops up and down when pressed",
+      "verdict": "caution",
+      "verdictText": "Food is still safe — but not shelf-stable. Act within a week.",
+      "steps": [
+        {
+          "text": "<strong>Refrigerate immediately.</strong> An unsealed jar is not shelf-stable but the food inside is still perfectly safe to eat."
+        },
+        {
+          "text": "<strong>Check the lid and rim.</strong> Look for chips on the jar rim, food debris on the sealing surface, or a defective lid. Any of these can cause seal failure."
+        },
+        {
+          "text": "<strong>You can reprocess within 24 hours</strong> if you act fast. Use a new lid, check the rim for chips, and run the full processing time again from scratch."
+        },
+        {
+          "text": "<strong>Or just eat it.</strong> If you don't want to reprocess, refrigerate and use within 1 week — same as any open jar."
+        }
+      ],
+      "note": "A single failed seal is common and not a sign you did anything dangerously wrong. Lid defects and rim chips are the most common culprits.",
+      "followupIds": [
+        "many-no-seal"
+      ]
+    },
+    {
+      "id": "many-no-seal",
+      "icon": "🫙",
+      "title": "Multiple lids didn't seal",
+      "sub": null,
+      "verdict": "caution",
+      "verdictText": "Likely a process error — check these common causes.",
+      "steps": [
+        {
+          "text": "<strong>Were the jar rims clean before lidding?</strong> Even a tiny drop of jam or oil on the rim prevents a seal. Wipe rims with a damp cloth before every lid."
+        },
+        {
+          "text": "<strong>Were lids simmered (not boiled)?</strong> Boiling lids can damage the sealing compound. Keep them in hot but not boiling water until use."
+        },
+        {
+          "text": "<strong>Were bands finger-tight only?</strong> Over-tightening prevents air from venting during processing, which causes seal failure. Snug, not tight."
+        },
+        {
+          "text": "<strong>Was headspace correct?</strong> Too little headspace (food expanding has nowhere to go) or too much (too much air to displace) both cause failures."
+        }
+      ],
+      "note": "Refrigerate all unsealed jars. Use within 1 week. You can reprocess any jar within 24 hours with a new lid.",
+      "followupIds": null
+    },
+    {
+      "id": "liquid-loss",
+      "icon": "💧",
+      "title": "Liquid boiled out of jars",
+      "sub": "Siphoning — jar looks half-full after processing",
+      "verdict": "safe",
+      "verdictText": "✓ Safe to eat — quality may be slightly reduced.",
+      "steps": [
+        {
+          "text": "<strong>The seal is what matters, not the liquid level.</strong> If the lid sealed properly (firm, doesn't flex), the food is safe to eat regardless of how much liquid remains."
+        },
+        {
+          "text": "<strong>Check each jar individually.</strong> Liquid loss doesn't automatically break the seal — test every lid by pressing the center."
+        },
+        {
+          "text": "<strong>Don't open and top up with liquid.</strong> This would break the seal and require full reprocessing. If sealed, leave it."
+        },
+        {
+          "text": "<strong>Store and use normally</strong> if sealed. Food near the top without liquid may discolor slightly but is still safe. Use sooner rather than later."
+        }
+      ],
+      "note": "Siphoning is usually caused by fluctuating heat, removing jars too quickly, or over-tightening bands. Consistent boil and finger-tight bands prevent it.",
+      "followupIds": null
+    },
+    {
+      "id": "cracked-jar",
+      "icon": "💔",
+      "title": "Jar cracked during processing",
+      "sub": "Visible crack or shatter in the canner",
+      "verdict": "danger",
+      "verdictText": "Discard that jar — do not eat the contents.",
+      "steps": [
+        {
+          "text": "<strong>Discard the jar and its contents immediately.</strong> Glass fragments may be in the food and cannot be safely removed."
+        },
+        {
+          "text": "<strong>Check adjacent jars carefully</strong> for glass chips or cracks. If any other jar has visible damage, discard it too."
+        },
+        {
+          "text": "<strong>Finish processing the remaining intact jars</strong> — the cracked jar doesn't affect them if they're undamaged."
+        },
+        {
+          "text": "<strong>Common causes:</strong> cold jars going into hot water (always pre-warm jars), old or hairline-cracked jars (inspect before use), or jars touching each other in the canner (use a rack)."
+        }
+      ],
+      "note": "Old jars and jars from non-canning brands (pasta sauce etc.) crack at much higher rates. Always use purpose-made mason jars.",
+      "followupIds": null
+    },
+    {
+      "id": "pressure-drop",
+      "icon": "📉",
+      "title": "Pressure dropped during processing",
+      "sub": "Gauge fell below target PSI mid-session",
+      "verdict": "danger",
+      "verdictText": "You must restart the processing timer from zero.",
+      "steps": [
+        {
+          "text": "<strong>Do not count any time processed at insufficient pressure.</strong> Low pressure means low temperature — botulism spores may survive."
+        },
+        {
+          "text": "<strong>Bring the canner back to correct pressure.</strong> Stabilize it at the required PSI before restarting the timer."
+        },
+        {
+          "text": "<strong>Restart the full processing time from zero</strong> once stable pressure is reached. Yes, the full time — not the remaining time."
+        },
+        {
+          "text": "<strong>Brief fluctuations (under 1–2 minutes) are generally okay</strong> if pressure never dropped to zero and was restored immediately. Use your judgment on how significant the drop was."
+        }
+      ],
+      "note": "Pressure drops are usually caused by adjusting heat too aggressively, drafts near the canner, or a faulty gasket. Keep heat steady once pressure is reached.",
+      "followupIds": null
+    },
+    {
+      "id": "forgot-acid",
+      "icon": "🍋",
+      "title": "Forgot to add acid to tomatoes",
+      "sub": "Lemon juice or citric acid not added",
+      "verdict": "danger",
+      "verdictText": "Do not store these jars — reprocess or refrigerate immediately.",
+      "steps": [
+        {
+          "text": "<strong>If jars are still hot and unsealed:</strong> Open them, add the correct acid (2 Tbsp bottled lemon juice per quart), wipe rims, add new lids, and reprocess the full time."
+        },
+        {
+          "text": "<strong>If jars have sealed and cooled:</strong> The acidity is insufficient for shelf-stable storage. Refrigerate and use within 1 week, or freeze."
+        },
+        {
+          "text": "<strong>Do not store unsealed at room temperature.</strong> Without acid, tomatoes can harbor botulism toxin even in a sealed jar — the seal alone is not enough."
+        }
+      ],
+      "note": "This is one of the most important rules in tomato canning. Modern tomato varieties are lower-acid than older ones, making added acid essential, not optional.",
+      "followupIds": null
+    },
+    {
+      "id": "food-looks-off",
+      "icon": "🤔",
+      "title": "Stored jar looks or smells off",
+      "sub": "Cloudiness, odd color, bulging lid, or strange smell",
+      "verdict": "danger",
+      "verdictText": "When in doubt, throw it out. Do not taste to check.",
+      "steps": [
+        {
+          "text": "<strong>Bulging lid or spurting liquid on opening = discard immediately.</strong> This indicates gas-producing bacterial growth. Do not taste."
+        },
+        {
+          "text": "<strong>Cloudy liquid in vegetables = potential spoilage.</strong> Discard. (Note: cloudiness in pickles from salt or starch is normal — use your nose to tell the difference.)"
+        },
+        {
+          "text": "<strong>Mold on top = discard the entire jar.</strong> Do not scoop off mold and eat what's beneath — toxins can penetrate the food."
+        },
+        {
+          "text": "<strong>Off smell on opening = discard.</strong> Botulism toxin itself is odorless, but other spoilage often produces off smells. Any off smell is a stop signal."
+        },
+        {
+          "text": "<strong>Dispose of suspect jars safely:</strong> Place in a heavy bag, seal it, and put in an outdoor bin. Don't pour down the drain or compost."
+        }
+      ],
+      "note": "Botulism toxin has no smell or taste — never taste-test suspect food. The rule is: if in doubt, throw it out.",
+      "followupIds": null
+    },
+    {
+      "id": "stuck-band",
+      "icon": "🔧",
+      "title": "Band is stuck and won't come off",
+      "sub": "Ring is rusted or seized onto the jar",
+      "verdict": "safe",
+      "verdictText": "✓ Not a safety issue — the seal is in the lid, not the band.",
+      "steps": [
+        {
+          "text": "<strong>The band is just a ring — it plays no role in keeping food safe</strong> once the jar has sealed. The lid's sealing compound does all the work."
+        },
+        {
+          "text": "<strong>Soak in warm water</strong> for 10–15 minutes to loosen rust or residue. A rubber jar-opener grip can give enough traction to twist it free."
+        },
+        {
+          "text": "<strong>Prevent it next time</strong> by removing bands after jars have cooled (24 hours), washing them, and storing jars without the bands on."
+        }
+      ],
+      "note": "Storing sealed jars without the band is actually recommended — it lets you detect a failed seal by feel, and prevents rust.",
+      "followupIds": null
+    }
+  ]
+}

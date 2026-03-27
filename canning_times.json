@@ -1,0 +1,757 @@
+{
+  "dataVersion": 1,
+  "sourceDate": "2015",
+  "source": "USDA Complete Guide to Home Canning, 2015 revision",
+  "sourceURL": "https://nchfp.uga.edu/resources/category/usda-guide",
+  "altitudeAdjustments": {
+    "waterBath": {
+      "note": "Add extra minutes to base processing time based on altitude",
+      "adjustments": [
+        { "maxFt": 1000,  "addMinutes": 0  },
+        { "maxFt": 3000,  "addMinutes": 5  },
+        { "maxFt": 6000,  "addMinutes": 10 },
+        { "maxFt": 8000,  "addMinutes": 15 },
+        { "maxFt": 10000, "addMinutes": 20 }
+      ]
+    },
+    "pressure": {
+      "weightedGauge": [
+        { "maxFt": 1000, "psi": 10 },
+        { "minFt": 1001, "psi": 15 }
+      ],
+      "dialGauge": [
+        { "maxFt": 2000, "psi": 11 },
+        { "maxFt": 4000, "psi": 12 },
+        { "maxFt": 6000, "psi": 13 },
+        { "maxFt": 8000, "psi": 14 }
+      ]
+    }
+  },
+  "categories": [
+    {
+      "id": "fruits",
+      "name": "Fruits",
+      "method": "waterBath",
+      "foods": [
+        {
+          "id": "apples-sliced",
+          "name": "Apples, sliced",
+          "packStyles": ["hot"],
+          "notes": "Hot pack only. Acidic enough for water bath without added acid.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "hot": 20 },
+            "quart": { "hot": 20 }
+          }
+        },
+        {
+          "id": "applesauce",
+          "name": "Applesauce",
+          "packStyles": ["hot"],
+          "notes": "Hot pack only.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "hot": 20 },
+            "quart": { "hot": 20 }
+          }
+        },
+        {
+          "id": "berries-whole",
+          "name": "Berries, whole (blueberries, gooseberries)",
+          "packStyles": ["raw", "hot"],
+          "notes": "Raw pack: no added liquid needed. Hot pack: heat in syrup.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 15, "hot": 15 },
+            "quart": { "raw": 20, "hot": 20 }
+          }
+        },
+        {
+          "id": "cherries-whole",
+          "name": "Cherries, whole",
+          "packStyles": ["raw", "hot"],
+          "notes": "Pit if desired. Sweet or sour varieties.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 25, "hot": 15 },
+            "quart": { "raw": 25, "hot": 20 }
+          }
+        },
+        {
+          "id": "fruit-purees",
+          "name": "Fruit purées (nectarine, peach, pear, apricot)",
+          "packStyles": ["hot"],
+          "notes": "Hot pack only. Do not include banana, fig, or Asian pear.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "hot": 15 },
+            "quart": { "hot": 15 }
+          }
+        },
+        {
+          "id": "peaches-nectarines",
+          "name": "Peaches or nectarines",
+          "packStyles": ["raw", "hot"],
+          "notes": "Peel, pit, halve or slice. Add lemon juice to prevent browning.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 25, "hot": 20 },
+            "quart": { "raw": 30, "hot": 25 }
+          }
+        },
+        {
+          "id": "pears",
+          "name": "Pears",
+          "packStyles": ["hot"],
+          "notes": "Hot pack only. Peel, halve, and core.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "hot": 20 },
+            "quart": { "hot": 25 }
+          }
+        },
+        {
+          "id": "plums",
+          "name": "Plums",
+          "packStyles": ["raw", "hot"],
+          "notes": "Freestone varieties work best. Prick skins if canning whole.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 20, "hot": 20 },
+            "quart": { "raw": 25, "hot": 25 }
+          }
+        },
+        {
+          "id": "rhubarb",
+          "name": "Rhubarb, stewed",
+          "packStyles": ["hot"],
+          "notes": "Hot pack only. Leaves are toxic — use stalks only.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "hot": 15 },
+            "quart": { "hot": 15 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tomatoes",
+      "name": "Tomatoes",
+      "method": "waterBath",
+      "acidRequired": true,
+      "acidNote": "Add 2 Tbsp bottled lemon juice OR ½ tsp citric acid per quart (half for pints). Acid is required for safety.",
+      "foods": [
+        {
+          "id": "tomatoes-whole-halved",
+          "name": "Tomatoes, whole or halved",
+          "packStyles": ["raw", "hot"],
+          "notes": "Must add acid. Raw pack: no added liquid. Hot pack: submerge in boiling water.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 40, "hot": 40 },
+            "quart": { "raw": 45, "hot": 45 }
+          }
+        },
+        {
+          "id": "tomatoes-crushed",
+          "name": "Tomatoes, crushed",
+          "packStyles": ["hot"],
+          "notes": "Hot pack only. Must add acid.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "hot": 35 },
+            "quart": { "hot": 45 }
+          }
+        },
+        {
+          "id": "tomato-juice",
+          "name": "Tomato juice",
+          "packStyles": ["hot"],
+          "notes": "Must add acid. Strain out seeds and skins after cooking.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "hot": 35 },
+            "quart": { "hot": 40 }
+          }
+        },
+        {
+          "id": "tomato-sauce",
+          "name": "Tomato sauce",
+          "packStyles": ["hot"],
+          "notes": "Must add acid. Plain tomato sauce — no added vegetables.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "hot": 35 },
+            "quart": { "hot": 40 }
+          }
+        },
+        {
+          "id": "salsa-tomato",
+          "name": "Salsa, tomato (standard recipe)",
+          "packStyles": ["hot"],
+          "notes": "Use tested recipe only — do not alter vegetable ratios. Acid is built into tested recipes.",
+          "times": {
+            "halfPint": { "hot": 15 },
+            "pint":     { "hot": 15 },
+            "quart":    null
+          }
+        }
+      ]
+    },
+    {
+      "id": "pickles",
+      "name": "Pickles & relishes",
+      "method": "waterBath",
+      "acidNote": "Vinegar provides the acid — use 5% acidity vinegar only. Do not reduce vinegar in recipes.",
+      "foods": [
+        {
+          "id": "pickles-dill",
+          "name": "Dill pickles",
+          "packStyles": ["raw"],
+          "notes": "Use pickling cucumbers. Process within 24 hours of picking for best texture.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 10 },
+            "quart": { "raw": 15 }
+          }
+        },
+        {
+          "id": "pickles-bread-butter",
+          "name": "Bread and butter pickles",
+          "packStyles": ["hot"],
+          "notes": "Slice cucumbers. Salt and drain before packing.",
+          "times": {
+            "halfPint": { "hot": 10 },
+            "pint":     { "hot": 10 },
+            "quart":    null
+          }
+        },
+        {
+          "id": "pickles-sweet",
+          "name": "Sweet pickles",
+          "packStyles": ["hot"],
+          "times": {
+            "halfPint": { "hot": 10 },
+            "pint":     { "hot": 10 },
+            "quart":    null
+          }
+        },
+        {
+          "id": "pickles-beets",
+          "name": "Pickled beets",
+          "packStyles": ["hot"],
+          "notes": "Cook beets until tender before pickling. Remove skin.",
+          "times": {
+            "halfPint": { "hot": 30 },
+            "pint":     { "hot": 30 },
+            "quart":    { "hot": 35 }
+          }
+        },
+        {
+          "id": "pickles-peppers",
+          "name": "Pickled peppers",
+          "packStyles": ["raw"],
+          "notes": "Any sweet or hot pepper variety. Wear gloves with hot peppers.",
+          "times": {
+            "halfPint": { "raw": 10 },
+            "pint":     { "raw": 10 },
+            "quart":    null
+          }
+        },
+        {
+          "id": "relish-pickle",
+          "name": "Pickle relish",
+          "packStyles": ["hot"],
+          "times": {
+            "halfPint": { "hot": 10 },
+            "pint":     { "hot": 10 },
+            "quart":    null
+          }
+        },
+        {
+          "id": "pickles-okra",
+          "name": "Pickled okra",
+          "packStyles": ["raw"],
+          "notes": "Use small, tender pods. Pack tightly.",
+          "times": {
+            "halfPint": null,
+            "pint":     { "raw": 10 },
+            "quart":    null
+          }
+        }
+      ]
+    },
+    {
+      "id": "jams-jellies",
+      "name": "Jams, jellies & preserves",
+      "method": "waterBath",
+      "notes": "Most jams and jellies use pectin. Follow tested recipe for correct sugar/acid ratios.",
+      "foods": [
+        {
+          "id": "jam-fruit",
+          "name": "Fruit jam (berry, peach, plum, apricot)",
+          "packStyles": ["hot"],
+          "times": {
+            "halfPint": { "hot": 5 },
+            "pint":     { "hot": 5 },
+            "quart":    null
+          }
+        },
+        {
+          "id": "jelly-fruit",
+          "name": "Fruit jelly (grape, apple, berry)",
+          "packStyles": ["hot"],
+          "times": {
+            "halfPint": { "hot": 5 },
+            "pint":     { "hot": 5 },
+            "quart":    null
+          }
+        },
+        {
+          "id": "preserves-fruit",
+          "name": "Fruit preserves",
+          "packStyles": ["hot"],
+          "times": {
+            "halfPint": { "hot": 5 },
+            "pint":     { "hot": 5 },
+            "quart":    null
+          }
+        },
+        {
+          "id": "butter-apple",
+          "name": "Apple butter",
+          "packStyles": ["hot"],
+          "times": {
+            "halfPint": { "hot": 5 },
+            "pint":     { "hot": 5 },
+            "quart":    { "hot": 10 }
+          }
+        },
+        {
+          "id": "marmalade",
+          "name": "Marmalade",
+          "packStyles": ["hot"],
+          "times": {
+            "halfPint": { "hot": 5 },
+            "pint":     { "hot": 5 },
+            "quart":    null
+          }
+        }
+      ]
+    },
+    {
+      "id": "vegetables",
+      "name": "Vegetables",
+      "method": "pressure",
+      "notes": "Low-acid foods — pressure canning required. Water bath is NOT safe for these.",
+      "foods": [
+        {
+          "id": "asparagus",
+          "name": "Asparagus",
+          "packStyles": ["raw", "hot"],
+          "notes": "Use tender spears. Trim tough ends.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 30, "hot": 30 },
+            "quart": { "raw": 40, "hot": 40 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "beans-green",
+          "name": "Green beans (snap beans)",
+          "packStyles": ["raw", "hot"],
+          "notes": "One of the most commonly home-canned vegetables.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 20, "hot": 20 },
+            "quart": { "raw": 25, "hot": 25 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "beans-dried",
+          "name": "Beans, dried (navy, pinto, kidney, black)",
+          "packStyles": ["hot"],
+          "notes": "Rehydrate overnight before canning. Hot pack only.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "hot": 75 },
+            "quart": { "hot": 90 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "beets",
+          "name": "Beets",
+          "packStyles": ["hot"],
+          "notes": "Hot pack only. Cook until skins slip off. Remove skins before packing.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "hot": 30 },
+            "quart": { "hot": 35 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "carrots",
+          "name": "Carrots",
+          "packStyles": ["raw", "hot"],
+          "notes": "Peel and slice or dice uniformly for even heat penetration.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 25, "hot": 25 },
+            "quart": { "raw": 30, "hot": 30 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "corn-whole-kernel",
+          "name": "Corn, whole kernel",
+          "packStyles": ["raw", "hot"],
+          "notes": "Cut kernels off cob. Do not scrape — cut only.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 55, "hot": 55 },
+            "quart": { "raw": 85, "hot": 85 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "corn-cream-style",
+          "name": "Corn, cream style",
+          "packStyles": ["raw", "hot"],
+          "notes": "Pint jars only — density prevents safe processing in quarts.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 95, "hot": 85 },
+            "quart": null
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "greens-leafy",
+          "name": "Greens (spinach, kale, chard, collards)",
+          "packStyles": ["hot"],
+          "notes": "Hot pack only. Greens pack down significantly — prep more than you think.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "hot": 70 },
+            "quart": { "hot": 90 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "mushrooms",
+          "name": "Mushrooms",
+          "packStyles": ["hot"],
+          "notes": "Half-pint or pint only. Trim stems. Use within 1 hour of picking or purchase.",
+          "times": {
+            "halfPint": { "hot": 45 },
+            "pint":     { "hot": 45 },
+            "quart":    null
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "okra",
+          "name": "Okra",
+          "packStyles": ["raw", "hot"],
+          "notes": "Use young, tender pods under 4 inches long.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 25, "hot": 25 },
+            "quart": { "raw": 40, "hot": 40 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "peas-shelled",
+          "name": "Peas, shelled (green or English)",
+          "packStyles": ["raw", "hot"],
+          "notes": "Shell just before canning. Do not use split peas.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 40, "hot": 40 },
+            "quart": { "raw": 40, "hot": 40 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "peppers",
+          "name": "Peppers (sweet or hot)",
+          "packStyles": ["raw"],
+          "notes": "Half-pint or pint only. Remove seeds and membranes. Flatten halves.",
+          "times": {
+            "halfPint": { "raw": 35 },
+            "pint":     { "raw": 35 },
+            "quart":    null
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "potatoes-white",
+          "name": "Potatoes, white (cubed)",
+          "packStyles": ["raw", "hot"],
+          "notes": "Peel and cube uniformly. Rinse in cold water to prevent browning.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 35, "hot": 35 },
+            "quart": { "raw": 40, "hot": 40 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "pumpkin-cubed",
+          "name": "Pumpkin or winter squash, cubed",
+          "packStyles": ["hot"],
+          "notes": "Cube only — do not mash or purée. Density of purée prevents safe heat penetration.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "hot": 55 },
+            "quart": { "hot": 90 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "sweet-potatoes",
+          "name": "Sweet potatoes",
+          "packStyles": ["hot"],
+          "notes": "Dry pack (no liquid) or wet pack. Do not mash.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "hot": 65 },
+            "quart": { "hot": 90 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "meats",
+      "name": "Meats & poultry",
+      "method": "pressure",
+      "notes": "All meats require pressure canning. Never water bath can meat.",
+      "foods": [
+        {
+          "id": "beef-cubed",
+          "name": "Beef, cubed or strips",
+          "packStyles": ["raw", "hot"],
+          "notes": "Remove excess fat. 1–1½ inch pieces.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 75, "hot": 75 },
+            "quart": { "raw": 90, "hot": 90 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "ground-meat",
+          "name": "Ground meat (beef, pork, turkey)",
+          "packStyles": ["hot"],
+          "notes": "Brown and drain fat before packing. Hot pack only.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "hot": 75 },
+            "quart": { "hot": 90 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "pork-cubed",
+          "name": "Pork, cubed or strips",
+          "packStyles": ["raw", "hot"],
+          "notes": "Remove excess fat. Same times as beef.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 75, "hot": 75 },
+            "quart": { "raw": 90, "hot": 90 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "poultry-boneless",
+          "name": "Poultry, boneless (chicken, turkey, duck)",
+          "packStyles": ["raw", "hot"],
+          "notes": "Remove skin and excess fat before packing.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 75, "hot": 75 },
+            "quart": { "raw": 90, "hot": 90 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "poultry-bone-in",
+          "name": "Poultry, bone-in",
+          "packStyles": ["raw", "hot"],
+          "notes": "Shorter time than boneless due to bone conducting heat inward.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 65, "hot": 65 },
+            "quart": { "raw": 75, "hot": 75 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "fish-tuna",
+          "name": "Tuna",
+          "packStyles": ["raw"],
+          "notes": "Half-pint or pint only. Clean and remove dark meat. Add no liquid.",
+          "times": {
+            "halfPint": { "raw": 100 },
+            "pint":     { "raw": 100 },
+            "quart":    null
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "fish-other",
+          "name": "Fish, other (salmon, mackerel, trout)",
+          "packStyles": ["raw"],
+          "notes": "Pint jars only. Remove skin and bones or leave in (bones soften and are edible).",
+          "times": {
+            "halfPint": null,
+            "pint":  { "raw": 100 },
+            "quart": null
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "soups-stews",
+      "name": "Soups & stews",
+      "method": "pressure",
+      "notes": "Pressure can only. Do not thicken with flour or cornstarch before canning — thicken after opening.",
+      "foods": [
+        {
+          "id": "soup-vegetable",
+          "name": "Vegetable soup (mixed vegetables)",
+          "packStyles": ["hot"],
+          "notes": "Hot pack only. Do not include pasta, rice, flour, or dairy. Fill jars half-full of solids.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "hot": 60 },
+            "quart": { "hot": 75 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "soup-meat",
+          "name": "Meat and vegetable soup",
+          "packStyles": ["hot"],
+          "notes": "Use the longest processing time of any ingredient in the soup.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "hot": 60 },
+            "quart": { "hot": 75 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "chili-con-carne",
+          "name": "Chili con carne",
+          "packStyles": ["hot"],
+          "notes": "USDA tested recipe only. Do not add extra beans or change ratios.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "hot": 75 },
+            "quart": { "hot": 90 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        },
+        {
+          "id": "stock-broth",
+          "name": "Stock or broth (chicken, beef, vegetable)",
+          "packStyles": ["hot"],
+          "notes": "Strain out all solids before canning. Skim fat.",
+          "times": {
+            "halfPint": null,
+            "pint":  { "hot": 20 },
+            "quart": { "hot": 25 }
+          },
+          "pressure": {
+            "weightedGauge": { "under1000ft": 10, "over1000ft": 15 },
+            "dialGauge": { "0-2000ft": 11, "2001-4000ft": 12, "4001-6000ft": 13, "6001-8000ft": 14 }
+          }
+        }
+      ]
+    }
+  ]
+}

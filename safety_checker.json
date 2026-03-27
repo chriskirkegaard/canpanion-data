@@ -1,0 +1,749 @@
+{
+  "dataVersion": 1,
+  "description": "Safe/not-safe food checker database for CANpanion",
+  "entries": [
+    {
+      "id": "apples",
+      "terms": [
+        "apple",
+        "apples",
+        "applesauce",
+        "apple butter"
+      ],
+      "status": "wb",
+      "emoji": "🍎",
+      "name": "Apples / applesauce",
+      "verdict": "Safe — water bath",
+      "method": "Water bath",
+      "body": "High-acid fruit safe for water bath canning. Apple butter is also safe. Do not can apple purée or sauce with low-acid add-ins.",
+      "tip": "Tested times: pints 20 min, quarts 20 min at sea level.",
+      "foodId": "applesauce",
+      "foodCat": "fruits"
+    },
+    {
+      "id": "peaches",
+      "terms": [
+        "peach",
+        "peaches",
+        "nectarine",
+        "nectarines"
+      ],
+      "status": "wb",
+      "emoji": "🍑",
+      "name": "Peaches / nectarines",
+      "verdict": "Safe — water bath",
+      "method": "Water bath",
+      "body": "High-acid stone fruits. Peel before canning. Add lemon juice or ascorbic acid to prevent browning.",
+      "tip": "Pints 25 min raw pack, quarts 30 min raw pack.",
+      "foodId": "peaches",
+      "foodCat": "fruits"
+    },
+    {
+      "id": "berries",
+      "terms": [
+        "strawberry",
+        "strawberries",
+        "berry",
+        "berries",
+        "blueberry",
+        "blueberries",
+        "raspberry",
+        "raspberries"
+      ],
+      "status": "wb",
+      "emoji": "🍓",
+      "name": "Berries",
+      "verdict": "Safe — water bath",
+      "method": "Water bath",
+      "body": "Most berries are high-acid and safe for water bath. Works as jam, jelly, or whole berries in syrup.",
+      "tip": null,
+      "foodId": "berries",
+      "foodCat": "fruits"
+    },
+    {
+      "id": "jams",
+      "terms": [
+        "jam",
+        "jelly",
+        "preserves",
+        "marmalade",
+        "conserve"
+      ],
+      "status": "wb",
+      "emoji": "🍯",
+      "name": "Jams & jellies",
+      "verdict": "Safe — water bath",
+      "method": "Water bath",
+      "body": "Classic water bath food. The high sugar and acid content makes them shelf-stable. Use tested recipes — don't reduce sugar, it's part of the preservation.",
+      "tip": "Half-pints process 5 min at sea level.",
+      "foodId": "fruit-jam",
+      "foodCat": "jams"
+    },
+    {
+      "id": "pickles",
+      "terms": [
+        "pickle",
+        "pickles",
+        "dill",
+        "gherkin",
+        "bread and butter"
+      ],
+      "status": "wb",
+      "emoji": "🥒",
+      "name": "Pickles",
+      "verdict": "Safe — water bath",
+      "method": "Water bath",
+      "body": "The vinegar brine creates the acidity needed for water bath safety. Always use 5% acidity vinegar — do not substitute or dilute.",
+      "tip": "Never reduce vinegar in a tested pickle recipe.",
+      "foodId": "dill-pickles",
+      "foodCat": "pickles"
+    },
+    {
+      "id": "tomatoes",
+      "terms": [
+        "tomato",
+        "tomatoes",
+        "tomato sauce",
+        "tomato juice",
+        "crushed tomatoes"
+      ],
+      "status": "caution",
+      "emoji": "🍅",
+      "name": "Tomatoes",
+      "verdict": "Safe — with conditions",
+      "method": "Water bath",
+      "body": "Tomatoes are borderline acid. Modern varieties can be lower-acid than older ones, so added acid is now required.",
+      "tip": "Add 2 Tbsp bottled lemon juice OR ½ tsp citric acid per quart. Bottled only — fresh lemon juice isn't consistent enough.",
+      "foodId": "tomatoes-whole",
+      "foodCat": "tomatoes"
+    },
+    {
+      "id": "salsa",
+      "terms": [
+        "salsa"
+      ],
+      "status": "caution",
+      "emoji": "🌶️",
+      "name": "Salsa",
+      "verdict": "Safe — tested recipe only",
+      "method": "Water bath",
+      "body": "Safe only if you use a tested recipe. The vegetable-to-acid ratio must be exact. Do not add extra peppers, onion, or reduce the vinegar.",
+      "tip": "Use USDA or Ball tested salsa recipes only — never improvise.",
+      "foodId": "salsa-tomato",
+      "foodCat": "tomatoes"
+    },
+    {
+      "id": "pears",
+      "terms": [
+        "pear",
+        "pears"
+      ],
+      "status": "wb",
+      "emoji": "🍐",
+      "name": "Pears",
+      "verdict": "Safe — water bath",
+      "method": "Water bath",
+      "body": "Firm, slightly underripe pears work best. Hot pack only. Add lemon juice to acidify.",
+      "tip": null,
+      "foodId": "pears",
+      "foodCat": "fruits"
+    },
+    {
+      "id": "plums",
+      "terms": [
+        "plum",
+        "plums"
+      ],
+      "status": "wb",
+      "emoji": "🍑",
+      "name": "Plums",
+      "verdict": "Safe — water bath",
+      "method": "Water bath",
+      "body": "High-acid fruit. Can whole, halved, or as jam. Prick skin if canning whole to prevent bursting.",
+      "tip": null,
+      "foodId": "plums",
+      "foodCat": "fruits"
+    },
+    {
+      "id": "cherries",
+      "terms": [
+        "cherry",
+        "cherries"
+      ],
+      "status": "wb",
+      "emoji": "🍒",
+      "name": "Cherries",
+      "verdict": "Safe — water bath",
+      "method": "Water bath",
+      "body": "Sweet or sour. Pit if desired. Safe without added acid.",
+      "tip": null,
+      "foodId": "cherries",
+      "foodCat": "fruits"
+    },
+    {
+      "id": "rhubarb",
+      "terms": [
+        "rhubarb"
+      ],
+      "status": "wb",
+      "emoji": "🌿",
+      "name": "Rhubarb",
+      "verdict": "Safe — water bath",
+      "method": "Water bath",
+      "body": "High-acid — safe for water bath. Stalks only. Leaves are toxic and must never be used.",
+      "tip": null,
+      "foodId": null,
+      "foodCat": null
+    },
+    {
+      "id": "green-beans",
+      "terms": [
+        "green bean",
+        "green beans",
+        "snap bean",
+        "snap beans",
+        "string bean",
+        "string beans"
+      ],
+      "status": "pc",
+      "emoji": "🫘",
+      "name": "Green beans",
+      "verdict": "Pressure only",
+      "method": "Pressure canning",
+      "body": "Low-acid vegetable — pressure canning is required. Water bath cannot reach 240°F needed to kill botulism spores in low-acid foods.",
+      "tip": "Pints 20 min, quarts 25 min at 10 PSI.",
+      "foodId": "green-beans",
+      "foodCat": "vegetables"
+    },
+    {
+      "id": "carrots",
+      "terms": [
+        "carrot",
+        "carrots"
+      ],
+      "status": "pc",
+      "emoji": "🥕",
+      "name": "Carrots",
+      "verdict": "Pressure only",
+      "method": "Pressure canning",
+      "body": "Low-acid vegetable requiring pressure canning. Peel and cut uniformly for consistent heat penetration.",
+      "tip": null,
+      "foodId": "carrots",
+      "foodCat": "vegetables"
+    },
+    {
+      "id": "corn",
+      "terms": [
+        "corn",
+        "sweet corn",
+        "whole kernel corn",
+        "cream style corn"
+      ],
+      "status": "pc",
+      "emoji": "🌽",
+      "name": "Corn",
+      "verdict": "Pressure only",
+      "method": "Pressure canning",
+      "body": "Low-acid and dense — one of the longest pressure canning times. Cream-style corn is pints only due to density.",
+      "tip": "Whole kernel: pints 55 min, quarts 85 min. Cream-style: pints only, 95 min raw pack.",
+      "foodId": "corn",
+      "foodCat": "vegetables"
+    },
+    {
+      "id": "potatoes",
+      "terms": [
+        "potato",
+        "potatoes",
+        "white potato"
+      ],
+      "status": "pc",
+      "emoji": "🥔",
+      "name": "Potatoes",
+      "verdict": "Pressure only",
+      "method": "Pressure canning",
+      "body": "Low-acid. Cube only — do not mash or slice thinly. Rinse after cutting to prevent browning.",
+      "tip": null,
+      "foodId": "potatoes-white",
+      "foodCat": "vegetables"
+    },
+    {
+      "id": "sweet-potatoes",
+      "terms": [
+        "sweet potato",
+        "sweet potatoes",
+        "yam",
+        "yams"
+      ],
+      "status": "pc",
+      "emoji": "🍠",
+      "name": "Sweet potatoes",
+      "verdict": "Pressure only",
+      "method": "Pressure canning",
+      "body": "Low-acid. Cube or halve only — do not mash or purée. Mashed sweet potato is not approved for canning.",
+      "tip": null,
+      "foodId": null,
+      "foodCat": null
+    },
+    {
+      "id": "beets",
+      "terms": [
+        "beet",
+        "beets"
+      ],
+      "status": "caution",
+      "emoji": "🫀",
+      "name": "Beets",
+      "verdict": "Depends on preparation",
+      "method": "Varies",
+      "body": "Plain beets: pressure canning required (low-acid). Pickled beets with vinegar: water bath safe. The vinegar is what makes the difference.",
+      "tip": "Pickled beets — pints 30 min water bath. Plain beets — pints 30 min pressure.",
+      "foodId": null,
+      "foodCat": null
+    },
+    {
+      "id": "dried-beans",
+      "terms": [
+        "bean",
+        "beans",
+        "dried bean",
+        "dried beans",
+        "kidney bean",
+        "pinto bean",
+        "navy bean",
+        "black bean"
+      ],
+      "status": "pc",
+      "emoji": "🫘",
+      "name": "Dried beans",
+      "verdict": "Pressure only",
+      "method": "Pressure canning",
+      "body": "Rehydrate overnight before canning. Hot pack only. Low-acid food requiring pressure canning.",
+      "tip": null,
+      "foodId": "beans-dried",
+      "foodCat": "vegetables"
+    },
+    {
+      "id": "poultry",
+      "terms": [
+        "chicken",
+        "poultry",
+        "turkey",
+        "duck"
+      ],
+      "status": "pc",
+      "emoji": "🍗",
+      "name": "Poultry",
+      "verdict": "Pressure only",
+      "method": "Pressure canning",
+      "body": "All meat requires pressure canning. Remove skin and excess fat. Can raw or hot pack.",
+      "tip": null,
+      "foodId": "chicken",
+      "foodCat": "meats"
+    },
+    {
+      "id": "meat",
+      "terms": [
+        "beef",
+        "pork",
+        "lamb",
+        "venison",
+        "meat",
+        "ground beef",
+        "ground meat"
+      ],
+      "status": "pc",
+      "emoji": "🥩",
+      "name": "Meat",
+      "verdict": "Pressure only",
+      "method": "Pressure canning",
+      "body": "All meats require pressure canning — no exceptions. Remove excess fat to prevent seal failure.",
+      "tip": null,
+      "foodId": "beef",
+      "foodCat": "meats"
+    },
+    {
+      "id": "fish",
+      "terms": [
+        "fish",
+        "salmon",
+        "tuna",
+        "trout",
+        "mackerel"
+      ],
+      "status": "pc",
+      "emoji": "🐟",
+      "name": "Fish",
+      "verdict": "Pressure only",
+      "method": "Pressure canning",
+      "body": "All fish requires pressure canning. Pint jars only for most fish. Tuna and salmon are the most commonly home-canned.",
+      "tip": null,
+      "foodId": null,
+      "foodCat": null
+    },
+    {
+      "id": "soup",
+      "terms": [
+        "soup",
+        "stew",
+        "broth",
+        "stock",
+        "chili",
+        "chili con carne"
+      ],
+      "status": "pc",
+      "emoji": "🍲",
+      "name": "Soup / stew / broth",
+      "verdict": "Pressure only",
+      "method": "Pressure canning",
+      "body": "All soups and broths require pressure canning. Do not add pasta, rice, flour, or dairy before canning — add those after opening.",
+      "tip": "Never thicken with cornstarch or flour before canning. The density prevents safe heat penetration.",
+      "foodId": "broth",
+      "foodCat": "soups"
+    },
+    {
+      "id": "asparagus",
+      "terms": [
+        "asparagus"
+      ],
+      "status": "pc",
+      "emoji": "🌿",
+      "name": "Asparagus",
+      "verdict": "Pressure only",
+      "method": "Pressure canning",
+      "body": "Low-acid vegetable. Trim tough ends and process in pints or quarts.",
+      "tip": null,
+      "foodId": "asparagus",
+      "foodCat": "vegetables"
+    },
+    {
+      "id": "peas",
+      "terms": [
+        "pea",
+        "peas",
+        "green peas"
+      ],
+      "status": "pc",
+      "emoji": "🫛",
+      "name": "Peas",
+      "verdict": "Pressure only",
+      "method": "Pressure canning",
+      "body": "Shelled green peas only. Do not use split peas or dried peas without rehydrating.",
+      "tip": null,
+      "foodId": "peas",
+      "foodCat": "vegetables"
+    },
+    {
+      "id": "mushrooms",
+      "terms": [
+        "mushroom",
+        "mushrooms"
+      ],
+      "status": "pc",
+      "emoji": "🍄",
+      "name": "Mushrooms",
+      "verdict": "Pressure only",
+      "method": "Pressure canning",
+      "body": "Half-pint or pint jars only. Use within 1 hour of picking or purchase for best safety and quality.",
+      "tip": null,
+      "foodId": "mushrooms",
+      "foodCat": "vegetables"
+    },
+    {
+      "id": "okra",
+      "terms": [
+        "okra"
+      ],
+      "status": "pc",
+      "emoji": "🌿",
+      "name": "Okra",
+      "verdict": "Pressure only",
+      "method": "Pressure canning",
+      "body": "Low-acid. Use small, tender pods under 4 inches. Pickled okra with vinegar is water bath safe.",
+      "tip": null,
+      "foodId": "okra",
+      "foodCat": "vegetables"
+    },
+    {
+      "id": "greens",
+      "terms": [
+        "spinach",
+        "kale",
+        "greens",
+        "collard",
+        "chard",
+        "leafy green"
+      ],
+      "status": "pc",
+      "emoji": "🥬",
+      "name": "Leafy greens",
+      "verdict": "Pressure only",
+      "method": "Pressure canning",
+      "body": "All leafy greens are low-acid and require pressure canning. They pack down significantly — prep more than you think you need.",
+      "tip": null,
+      "foodId": "greens-leafy",
+      "foodCat": "vegetables"
+    },
+    {
+      "id": "butter",
+      "terms": [
+        "butter",
+        "canned butter",
+        "ghee"
+      ],
+      "status": "no",
+      "emoji": "🧈",
+      "name": "Butter",
+      "verdict": "Not approved for canning",
+      "method": null,
+      "body": "No USDA-tested process exists for home-canned butter. The density and fat content prevent reliable heat penetration, and botulism risk is real. Commercial canned butter is produced in conditions not replicable at home.",
+      "tip": "Freeze butter instead — it keeps beautifully for 6–12 months.",
+      "foodId": null,
+      "foodCat": null
+    },
+    {
+      "id": "pumpkin-puree",
+      "terms": [
+        "pumpkin puree",
+        "pumpkin butter",
+        "squash puree",
+        "butternut puree"
+      ],
+      "status": "no",
+      "emoji": "🎃",
+      "name": "Pumpkin / squash purée",
+      "verdict": "Not approved for canning",
+      "method": null,
+      "body": "Puréed pumpkin and squash are too dense for heat to penetrate safely to the center of the jar. The USDA only approves cubed pumpkin and squash. Pumpkin butter is also not approved.",
+      "tip": "Freeze pumpkin purée in 1-cup portions — it thaws perfectly for pies and baking.",
+      "foodId": null,
+      "foodCat": null
+    },
+    {
+      "id": "banana",
+      "terms": [
+        "banana",
+        "bananas"
+      ],
+      "status": "no",
+      "emoji": "🍌",
+      "name": "Bananas",
+      "verdict": "Not approved for canning",
+      "method": null,
+      "body": "No USDA-tested process exists for home-canned bananas. They're too low-acid for water bath, and the texture breaks down completely under pressure. Banana jam is also not approved.",
+      "tip": "Freeze sliced bananas for smoothies, or make banana bread and freeze that.",
+      "foodId": null,
+      "foodCat": null
+    },
+    {
+      "id": "eggs",
+      "terms": [
+        "egg",
+        "eggs"
+      ],
+      "status": "no",
+      "emoji": "🥚",
+      "name": "Eggs",
+      "verdict": "Not approved for canning",
+      "method": null,
+      "body": "Eggs cannot be safely home-canned. The protein structure and density make reliable heat penetration impossible. Pickled eggs must be refrigerated — they are not shelf-stable.",
+      "tip": "Pickled eggs in vinegar are safe in the refrigerator for 3–4 months, just not shelf-stable.",
+      "foodId": null,
+      "foodCat": null
+    },
+    {
+      "id": "dairy",
+      "terms": [
+        "dairy",
+        "milk",
+        "cream",
+        "cheese",
+        "yogurt",
+        "sour cream"
+      ],
+      "status": "no",
+      "emoji": "🥛",
+      "name": "Dairy products",
+      "verdict": "Not approved for canning",
+      "method": null,
+      "body": "No dairy product — milk, cream, cheese, yogurt, or sour cream — has a USDA-approved home canning process. Dairy proteins and fats create unsafe conditions in home canning environments.",
+      "tip": null,
+      "foodId": null,
+      "foodCat": null
+    },
+    {
+      "id": "bread",
+      "terms": [
+        "bread",
+        "quick bread",
+        "cake",
+        "muffin",
+        "biscuit",
+        "cornbread"
+      ],
+      "status": "no",
+      "emoji": "🍞",
+      "name": "Bread / baked goods",
+      "verdict": "Not approved for canning",
+      "method": null,
+      "body": "'Canned bread' is a popular trend but it's not safe. Baked goods in jars are moist enough to support botulism growth. The seal creates anaerobic conditions where the toxin thrives.",
+      "tip": "Baked goods freeze extremely well — wrap individually and freeze for up to 3 months.",
+      "foodId": null,
+      "foodCat": null
+    },
+    {
+      "id": "pasta",
+      "terms": [
+        "pasta",
+        "noodle",
+        "rice",
+        "grain"
+      ],
+      "status": "no",
+      "emoji": "🍝",
+      "name": "Pasta / rice / grains",
+      "verdict": "Not approved — remove before canning",
+      "method": null,
+      "body": "Starches absorb liquid and swell unpredictably during processing, making heat penetration unreliable. Add pasta, rice, or grains to soups after opening the jar.",
+      "tip": "Can the soup or broth without starches. Cook and add noodles or rice fresh when serving.",
+      "foodId": null,
+      "foodCat": null
+    },
+    {
+      "id": "flour",
+      "terms": [
+        "flour",
+        "cornstarch",
+        "thickener",
+        "thickened"
+      ],
+      "status": "no",
+      "emoji": "🌾",
+      "name": "Flour / thickeners",
+      "verdict": "Not approved — add after opening",
+      "method": null,
+      "body": "Thickened sauces and soups cannot be safely canned. Starch density prevents heat from reaching the center of the jar. Thicken with flour or cornstarch after opening.",
+      "tip": "Can the thin base, then thicken on the stovetop when you're ready to eat.",
+      "foodId": null,
+      "foodCat": null
+    },
+    {
+      "id": "coconut",
+      "terms": [
+        "coconut",
+        "coconut milk",
+        "coconut cream"
+      ],
+      "status": "no",
+      "emoji": "🥥",
+      "name": "Coconut",
+      "verdict": "Not approved for canning",
+      "method": null,
+      "body": "No USDA-tested home canning process exists for coconut or coconut milk. The fat content and density make safe processing unreliable.",
+      "tip": null,
+      "foodId": null,
+      "foodCat": null
+    },
+    {
+      "id": "avocado",
+      "terms": [
+        "avocado",
+        "guacamole"
+      ],
+      "status": "no",
+      "emoji": "🥑",
+      "name": "Avocado / guacamole",
+      "verdict": "Not approved for canning",
+      "method": null,
+      "body": "Avocados are too low in acid and too dense for safe home canning. The texture and safety cannot be maintained. Guacamole has no approved home canning process.",
+      "tip": "Freeze guacamole in zip-lock bags with the air pressed out — it keeps 3–4 months.",
+      "foodId": null,
+      "foodCat": null
+    },
+    {
+      "id": "figs",
+      "terms": [
+        "fig",
+        "figs"
+      ],
+      "status": "caution",
+      "emoji": "🟣",
+      "name": "Figs",
+      "verdict": "Safe — with conditions",
+      "method": "Water bath",
+      "body": "Figs are borderline low-acid. They require added acid (lemon juice or citric acid) AND a tested recipe for water bath canning. They cannot be canned plain without acidification.",
+      "tip": "Add 1 Tbsp bottled lemon juice per pint, 2 Tbsp per quart. Use only tested USDA fig recipes.",
+      "foodId": null,
+      "foodCat": null
+    },
+    {
+      "id": "nuts",
+      "terms": [
+        "nut",
+        "nuts",
+        "peanut",
+        "almond",
+        "walnut"
+      ],
+      "status": "no",
+      "emoji": "🥜",
+      "name": "Nuts",
+      "verdict": "Not approved for canning",
+      "method": null,
+      "body": "No USDA-approved home canning process exists for nuts. The fat content creates rancidity and safety issues. Nut butters are also not approved.",
+      "tip": null,
+      "foodId": null,
+      "foodCat": null
+    },
+    {
+      "id": "zucchini",
+      "terms": [
+        "zucchini",
+        "zucchini squash",
+        "summer squash",
+        "yellow squash"
+      ],
+      "status": "no",
+      "emoji": "🥒",
+      "name": "Zucchini / summer squash",
+      "verdict": "Not approved for canning",
+      "method": null,
+      "body": "The USDA withdrew approval for canning zucchini in 2004 — researchers found the density is inconsistent and heat penetration cannot be guaranteed. Despite many old recipes online, it's not currently approved.",
+      "tip": "Freeze zucchini: blanch 3 min, cool, freeze in portions. Keeps 10–12 months.",
+      "foodId": null,
+      "foodCat": null
+    },
+    {
+      "id": "mashed-potatoes",
+      "terms": [
+        "mashed potato",
+        "mashed potatoes"
+      ],
+      "status": "no",
+      "emoji": "🥔",
+      "name": "Mashed potatoes",
+      "verdict": "Not approved — cube only",
+      "method": null,
+      "body": "Mashed potatoes are too dense for safe heat penetration. Only cubed white potatoes have an approved process. The same applies to puréed sweet potatoes.",
+      "tip": "Can cubed potatoes instead — they're easy to mash after opening.",
+      "foodId": null,
+      "foodCat": null
+    },
+    {
+      "id": "melons",
+      "terms": [
+        "watermelon",
+        "cantaloupe",
+        "melon"
+      ],
+      "status": "no",
+      "emoji": "🍉",
+      "name": "Melons",
+      "verdict": "Not approved for canning",
+      "method": null,
+      "body": "Melons have no USDA-approved home canning process. Their low acid and high water content create unpredictable results. Pickled watermelon rind is the one exception.",
+      "tip": "Pickled watermelon rind is water bath safe and delicious — search for a tested recipe.",
+      "foodId": null,
+      "foodCat": null
+    }
+  ]
+}
